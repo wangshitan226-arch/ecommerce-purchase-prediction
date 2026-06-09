@@ -1,0 +1,27 @@
+# 数据文件
+fresh_comp_offline/
+windows/
+*.csv
+*.pkl
+
+# 模型文件
+models/
+
+# 结果文件
+results/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PPT
+*.pptx
